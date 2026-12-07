@@ -1,6 +1,6 @@
 {
   "_note": "Namma Metro — auto-refreshed from OpenStreetMap Overpass API",
-  "_reviewed": "2026-11",
+  "_reviewed": "2026-12",
   "_source": "OpenStreetMap contributors (ODbL)",
   "lines": [
     {
@@ -625,7 +625,7 @@
       "color": "#E91E8C",
       "stations": [
         {
-          "name": "Suddaguntepalya",
+          "name": "S.G. Palya (Suddagunte Palya)",
           "lat": 12.929015,
           "lng": 77.600542,
           "order": 1,
@@ -639,14 +639,14 @@
           "phase": "operational"
         },
         {
-          "name": "N S Palya",
+          "name": "N.S. Palya - J.P. Nagar 4th Phase",
           "lat": 12.909433,
           "lng": 77.600221,
           "order": 3,
           "phase": "operational"
         },
         {
-          "name": "Bilekahalli IIM-B",
+          "name": "Bilekahalli-I.I.M.B",
           "lat": 12.895384,
           "lng": 77.599531,
           "order": 4,
